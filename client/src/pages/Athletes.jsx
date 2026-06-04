@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react';
 import { athleteService } from '../services/athleteService';
 import AddAthleteForm from '../components/athletes/AddAthleteForm';
+import { useAuth } from '../context/AuthContext';
 
 export default function Athletes() {
+  const { token } = useAuth();
   const [athletes, setAthletes] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
