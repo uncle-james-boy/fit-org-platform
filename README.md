@@ -7,8 +7,8 @@
 
 > A scalable, secure, and fully deployed full-stack digital ecosystem built for a real-world fitness and wellness organization. Designed to drive athlete recruitment, manage events, and showcase athletic excellence.
 
-🔗 **Live Frontend:** [Insert Vercel URL]
-🔗 **Live API:** [Insert Render URL]/api/health
+🔗 **Live Frontend:** https://fit-org-platform.vercel.app/
+🔗 **Live API:** https://fit-org-platform.onrender.com/api/health
 
 ---
 
